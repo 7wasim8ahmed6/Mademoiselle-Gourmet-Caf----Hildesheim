@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mademoiselle Gourmet Café – Hildesheim</title>
+  <meta name="description" content="Gemütliches Gourmet-Café in Hildesheim seit 2013. Hausgemachte Kuchen, Bio-Bagels, frische Suppen und außergewöhnliche Kaffeespezialitäten. Kurzer Hagen 3. Mo–Fr 9–18 Uhr.">
+  <meta property="og:title" content="Mademoiselle Gourmet Café Hildesheim">
+  <meta property="og:description" content="Lassen Sie sich verzaubern vom Charme vergangener Zeiten – artisanales Essen & Kaffeespezialitäten im Herzen Hildesheims.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#4AABA8">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Dancing+Script:wght@400;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <!-- ============ NAVBAR ============ -->
+  <header id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-main">Mademoiselle</span>
+        <span class="nav-logo-sub">Gourmet Café · Hildesheim</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="#about-strip">Über uns</a>
+        <a href="#menu">Speisekarte</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#hours">Öffnungszeiten</a>
+        <a href="gallery.html">Galerie</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="hamburger" id="hamburger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile Navigation" aria-modal="true">
+      <a href="#about-strip">Über uns</a>
+      <a href="#menu">Speisekarte</a>
+      <a href="#highlights">Highlights</a>
+      <a href="#hours">Öffnungszeiten</a>
+      <a href="gallery.html">Galerie</a>
+      <a href="#contact">Kontakt</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section id="hero">
+      <div class="hero-bg" role="img" aria-label="Gemütliche Atmosphäre im Mademoiselle Gourmet Café"></div>
+      <div class="container hero-content">
+        <div class="hero-rule"></div>
+        <p class="hero-subtitle">Mademoiselle</p>
+        <h1 class="hero-title">Gourmet Café</h1>
+        <p class="hero-city">Hildesheim · Seit 2013</p>
+        <p class="hero-motto">Lassen Sie sich verzaubern vom Charme vergangener Zeiten</p>
+        <div class="hero-ctas">
+          <a href="#menu" class="btn btn-primary">Speisekarte entdecken</a>
+          <a href="gallery.html" class="btn btn-ghost">Galerie ansehen</a>
+        </div>
+      </div>
+      <div class="scroll-indicator" id="scroll-indicator" aria-hidden="true">
+        <span>Mehr entdecken</span>
+        <div class="scroll-indicator-arrow"></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT STRIP ============ -->
+    <section id="about-strip" class="section-pad">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item" data-reveal="up">
+            <div class="stat-number">2013</div>
+            <div class="stat-label">Familiengeführt</div>
+            <div class="stat-sub">mit Herz &amp; Leidenschaft</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" data-reveal="up" data-reveal-delay="100">
+            <div class="stars">★★★★★</div>
+            <div class="stat-number">4,6</div>
+            <div class="stat-label">541+ Bewertungen · #8 in Hildesheim</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" data-reveal="up" data-reveal-delay="200">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Alles hausgemacht</div>
+            <div class="stat-sub">von der Tarte bis zur Limonade</div>
+          </div>
+        </div>
+        <div class="about-quote" data-reveal="up">
+          <p>Lassen Sie sich verzaubern vom Charme vergangener Zeiten</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section id="menu" class="section-pad">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <span class="label">Speisekarte</span>
+          <h2>Was uns besonders macht</h2>
+          <p>Alle Speisen entstehen täglich frisch in unserer Küche. Mediterrane und nahöstliche Einflüsse treffen auf Hildesheimer Gemütlichkeit.</p>
+          <div class="menu-diet-badges" style="margin-top:1rem;">
+            <span class="badge badge-green">🌱 Vegan</span>
+            <span class="badge badge-cream">V Vegetarisch</span>
+            <span class="badge badge-gold">GF Glutenfrei</span>
+          </div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="menu-tabs-wrapper" data-reveal="up" data-reveal-delay="100">
+          <div class="menu-tabs" role="tablist">
+            <button class="menu-tab active" role="tab" aria-selected="true" aria-controls="tab-breakfast" id="tab-btn-breakfast">
+              ☕ Frühstück &amp; Brunch
+            </button>
+            <button class="menu-tab" role="tab" aria-selected="false" aria-controls="tab-bagels" id="tab-btn-bagels">
+              🥯 Bagels &amp; Sandwiches
+            </button>
+            <button class="menu-tab" role="tab" aria-selected="false" aria-controls="tab-kuchen" id="tab-btn-kuchen">
+              🎂 Kuchen &amp; Süsses
+            </button>
+            <button class="menu-tab" role="tab" aria-selected="false" aria-controls="tab-suppe" id="tab-btn-suppe">
+              🥣 Suppen &amp; Salate
+            </button>
+            <button class="menu-tab" role="tab" aria-selected="false" aria-controls="tab-drinks" id="tab-btn-drinks">
+              ☕ Getränke
+            </button>
+          </div>
+        </div>
+
+        <!-- Panel: Frühstück -->
+        <div class="menu-panel active" id="tab-breakfast" role="tabpanel" aria-labelledby="tab-btn-breakfast">
+          <div class="menu-panel-grid">
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Klassisches Frühstück</div>
+                <div class="menu-item-desc">Zwei Eier nach Wahl, Aufschnitt, Käse, Brot &amp; Butter</div>
+              </div>
+              <div class="menu-item-price">€ 11,50</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Gourmet Frühstücksbrett</div>
+                <div class="menu-item-desc">Saisonale Aufschnitte, Antipasti, Käse, frisches Brot</div>
+              </div>
+              <div class="menu-item-price">auf Anfrage</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Avocado-Bagel</div>
+                <div class="menu-item-desc">Bio-Bagel, Avocado-Creme, Rucola, Kirschtomaten</div>
+                <div class="menu-item-tags"><span class="menu-item-tag">Vegan möglich</span></div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Veganes Frühstück</div>
+                <div class="menu-item-desc">Umfangreiche pflanzliche Auswahl, täglich frisch zubereitet</div>
+                <div class="menu-item-tags"><span class="menu-item-tag">🌱 Vegan</span></div>
+              </div>
+              <div class="menu-item-price">auf Anfrage</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel: Bagels -->
+        <div class="menu-panel" id="tab-bagels" role="tabpanel" aria-labelledby="tab-btn-bagels">
+          <div class="menu-panel-grid">
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Bio-Bagel nach Wahl</div>
+                <div class="menu-item-desc">Hausgemachter Bio-Bagel mit Wunschbelag – täglich neue Kreationen</div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Lachs-Bagel</div>
+                <div class="menu-item-desc">Räucherlachs, Frischkäse, Kapern, rote Zwiebeln</div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Veganer Bagel</div>
+                <div class="menu-item-desc">Cashew-Creme, gegrilltes Gemüse, Sprossen</div>
+                <div class="menu-item-tags"><span class="menu-item-tag">🌱 Vegan</span></div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Focaccia Sandwich</div>
+                <div class="menu-item-desc">Hausgemachte Focaccia, Mozzarella, Pesto, Rucola</div>
+                <div class="menu-item-tags"><span class="menu-item-tag">Vegetarisch</span></div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Tagesspezial</div>
+                <div class="menu-item-desc">Täglich wechselndes Sandwich nach Saison und Inspiration</div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel: Kuchen -->
+        <div class="menu-panel" id="tab-kuchen" role="tabpanel" aria-labelledby="tab-btn-kuchen">
+          <div class="menu-panel-grid">
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Cheesecake</div>
+                <div class="menu-item-desc">Klassisch cremig, nach Originalrezept – unwiderstehlich</div>
+              </div>
+              <div class="menu-item-price">€ 6,90</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Cheesecake mit Pistazien</div>
+                <div class="menu-item-desc">Sahniger Käsekuchen auf knuspriger Pistazienkruste</div>
+              </div>
+              <div class="menu-item-price">€ 6,90</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Erdbeer-Cheesecake mit Oreo</div>
+                <div class="menu-item-desc">Frisch, fruchtig und verführerisch gut</div>
+              </div>
+              <div class="menu-item-price">€ 6,90</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Veganer Nusskuchen</div>
+                <div class="menu-item-desc">Hausgemacht, 100% pflanzlich – voller Geschmack</div>
+                <div class="menu-item-tags"><span class="menu-item-tag">🌱 Vegan</span></div>
+              </div>
+              <div class="menu-item-price">€ 6,90</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Haselnusskuchen</div>
+                <div class="menu-item-desc">Hausgemacht mit zartem Karamell-Aroma</div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Tarte au Citron</div>
+                <div class="menu-item-desc">Klassische französische Zitronentarte, hausgemacht</div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Schokoladentarte</div>
+                <div class="menu-item-desc">Dunkle Schokolade, intensiver Geschmack, saftiger Kern</div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Monster Peanut Butter Cookie</div>
+                <div class="menu-item-desc">Erdnussbutter, Haferflocken, M&Ms – ein echter Klassiker</div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Brownie</div>
+                <div class="menu-item-desc">Saftig, intensiv schokoladig, hausgemacht</div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Kuchen im Glas</div>
+                <div class="menu-item-desc">Oreo &amp; Buttercreme – süßer Genuss zum Löffeln</div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel: Suppen -->
+        <div class="menu-panel" id="tab-suppe" role="tabpanel" aria-labelledby="tab-btn-suppe">
+          <div class="menu-panel-grid">
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Hausgemachte Tomatensuppe</div>
+                <div class="menu-item-desc">Täglich frisch gekocht, serviert mit frischem Brot</div>
+                <div class="menu-item-tags"><span class="menu-item-tag">Vegan möglich</span></div>
+              </div>
+              <div class="menu-item-price">€ 7,50</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Tagessuppe</div>
+                <div class="menu-item-desc">Wechselnde Kreation nach Saison, täglich frisch</div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Mediterraner Salat</div>
+                <div class="menu-item-desc">Rucola, Kirschtomaten, Gurke, Feta, Oliven, Zitronendressing</div>
+                <div class="menu-item-tags"><span class="menu-item-tag">Vegetarisch</span></div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Vegane Buddha Bowl</div>
+                <div class="menu-item-desc">Quinoa, Rösgemüse, Avocado, Tahini-Dressing</div>
+                <div class="menu-item-tags"><span class="menu-item-tag">🌱 Vegan</span></div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel: Getränke -->
+        <div class="menu-panel" id="tab-drinks" role="tabpanel" aria-labelledby="tab-btn-drinks">
+          <div class="menu-panel-grid">
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Kaffeespezialitäten</div>
+                <div class="menu-item-desc">Cappuccino, Latte Macchiato, Espresso – mit Arabica-Bohnen</div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Cold Brew</div>
+                <div class="menu-item-desc">12 Stunden kalt gebrüht, glatt und intensiv</div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Hausgemachte Limonade</div>
+                <div class="menu-item-desc">Zitrone, Ingwer, Minze oder Saisonfrucht – täglich frisch</div>
+                <div class="menu-item-tags"><span class="menu-item-tag">🌱 Vegan</span></div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Matcha Latte</div>
+                <div class="menu-item-desc">Bio-Matcha, Hafermilch oder Vollmilch nach Wahl</div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Tee-Auswahl</div>
+                <div class="menu-item-desc">Loose Leaf Tees aus aller Welt – warm oder kalt</div>
+                <div class="menu-item-tags"><span class="menu-item-tag">🌱 Vegan</span></div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-name">Heiße Schokolade</div>
+                <div class="menu-item-desc">Reich &amp; cremig, mit dunkler Schokolade zubereitet</div>
+              </div>
+              <div class="menu-item-price">Preis variiert</div>
+            </div>
+          </div>
+        </div>
+
+        <p class="menu-disclaimer">
+          Für aktuelle Preise und Verfügbarkeit kontaktieren Sie uns bitte direkt. Bitte informieren Sie uns über Allergien oder Unverträglichkeiten.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ HIGHLIGHTS ============ -->
+    <section id="highlights" class="section-pad">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <span class="label">Warum Mademoiselle</span>
+          <h2>Unser besonderes Versprechen</h2>
+        </div>
+        <div class="highlights-grid">
+          <div class="highlight-card" data-reveal="up">
+            <img class="highlight-card-img"
+              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=700&auto=format&fit=crop&q=80"
+              alt="Gemütliches Café-Ambiente" loading="lazy">
+            <div class="highlight-card-overlay">
+              <div class="highlight-card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              </div>
+              <h3>Vintage Ambiente</h3>
+              <p>Türkisfarbene Wände, antike Möbel und liebevolle Details entführen Sie in eine andere Zeit.</p>
+            </div>
+          </div>
+          <div class="highlight-card" data-reveal="up" data-reveal-delay="100">
+            <img class="highlight-card-img"
+              src="https://images.unsplash.com/photo-1519671282429-b8acf6a2ea8a?w=700&auto=format&fit=crop&q=80"
+              alt="Frisch gebackene Kuchen" loading="lazy">
+            <div class="highlight-card-overlay">
+              <div class="highlight-card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              </div>
+              <h3>Täglich frisch</h3>
+              <p>Von der Tarte au Citron bis zur hausgemachten Limonade – alles entsteht jeden Tag neu in unserer Küche.</p>
+            </div>
+          </div>
+          <div class="highlight-card" data-reveal="up" data-reveal-delay="200">
+            <img class="highlight-card-img"
+              src="https://images.unsplash.com/photo-1481833761820-0509d3217039?w=700&auto=format&fit=crop&q=80"
+              alt="Gemütliche Café-Ecke" loading="lazy">
+            <div class="highlight-card-overlay">
+              <div class="highlight-card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22" height="22"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+              </div>
+              <h3>Für alle da</h3>
+              <p>Hunde willkommen, barrierefrei, vegan und glutenfrei – bei uns ist jeder herzlich willkommen.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OPENING HOURS ============ -->
+    <section id="hours" class="section-pad">
+      <div class="container">
+        <div class="hours-layout">
+          <div>
+            <div class="hours-header" data-reveal="left">
+              <span class="label">Besuchen Sie uns</span>
+              <h2>Öffnungszeiten</h2>
+            </div>
+            <div class="hours-status-row" data-reveal="left" data-reveal-delay="100">
+              <span id="status-badge" class="badge" aria-live="polite" aria-atomic="true">Wird geladen…</span>
+            </div>
+            <div class="hours-list" data-reveal="left" data-reveal-delay="150">
+              <div class="hours-row" id="row-1"><span class="hours-day">Montag – Freitag</span><span class="hours-time">09:00 – 18:00 Uhr</span></div>
+              <div class="hours-row" id="row-6"><span class="hours-day">Samstag</span><span class="hours-time">10:00 – 18:00 Uhr</span></div>
+              <div class="hours-row" id="row-0"><span class="hours-day">Sonntag</span><span class="hours-closed">Geschlossen – <span style="font-family:'Dancing Script',cursive;font-size:0.95rem;">Genießen Sie Ihren Ruhetag</span></span></div>
+            </div>
+          </div>
+          <div class="hours-photo" data-reveal="scale">
+            <img src="images/gallery/photo1.jpg" alt="Innenansicht des Mademoiselle Gourmet Café" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section-pad">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <div data-reveal="left">
+              <span class="label">Anfahrt &amp; Kontakt</span>
+              <h2 style="margin-bottom: var(--space-8);">So finden Sie uns</h2>
+            </div>
+
+            <div class="contact-item" data-reveal="left" data-reveal-delay="100">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <div class="contact-item-label">Adresse</div>
+                <div class="contact-item-value">
+                  <a href="https://www.google.com/maps/dir/?api=1&destination=Kurzer+Hagen+3,+31134+Hildesheim" target="_blank" rel="noopener">
+                    Kurzer Hagen 3, 31134 Hildesheim
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item" data-reveal="left" data-reveal-delay="150">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.07 2.18 2 2 0 012.06 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <div class="contact-item-label">Telefon</div>
+                <div class="contact-item-value">
+                  <a href="tel:+4951211771883">+49 5121 1771883</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item" data-reveal="left" data-reveal-delay="200">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <div class="contact-item-label">Instagram</div>
+                <div class="contact-item-value">
+                  <a href="https://www.instagram.com/mademoiselle_gourmet_cafe/" target="_blank" rel="noopener">@mademoiselle_gourmet_cafe</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-amenities" data-reveal="left" data-reveal-delay="250">
+              <span class="badge badge-cream">🐾 Hunde willkommen</span>
+              <span class="badge badge-cream">♿ Barrierefreiheit</span>
+              <span class="badge badge-cream">🌿 Außenbereich</span>
+              <span class="badge badge-cream">📦 Takeaway &amp; Lieferung</span>
+            </div>
+          </div>
+
+          <div data-reveal="scale" data-reveal-delay="100">
+            <div class="map-wrapper">
+              <iframe
+                id="map-iframe"
+                data-src="https://maps.google.com/maps?q=Kurzer+Hagen+3,+31134+Hildesheim,+Germany&t=m&z=16&ie=UTF8&iwloc=B&output=embed"
+                src="about:blank"
+                title="Karte: Mademoiselle Gourmet Café Hildesheim"
+                allowfullscreen
+                loading="lazy">
+              </iframe>
+              <a class="map-link" href="https://www.google.com/maps/place/Kurzer+Hagen+3,+31134+Hildesheim" target="_blank" rel="noopener">
+                Auf Google Maps öffnen ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-logo-col">
+          <div class="footer-logo-name">Mademoiselle</div>
+          <span class="footer-logo-cafe">Gourmet Café · Hildesheim</span>
+          <p class="footer-motto">Lassen Sie sich verzaubern<br>vom Charme vergangener Zeiten</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/mademoiselle_gourmet_cafe/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#about-strip">Über uns</a></li>
+            <li><a href="#menu">Speisekarte</a></li>
+            <li><a href="#highlights">Highlights</a></li>
+            <li><a href="#hours">Öffnungszeiten</a></li>
+            <li><a href="gallery.html">Galerie</a></li>
+            <li><a href="#contact">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4>Kontakt</h4>
+          <ul>
+            <li><a href="tel:+4951211771883">+49 5121 1771883</a></li>
+            <li><a href="https://www.google.com/maps/dir/?api=1&destination=Kurzer+Hagen+3,+31134+Hildesheim" target="_blank" rel="noopener">Kurzer Hagen 3<br>31134 Hildesheim</a></li>
+            <li style="color:rgba(255,255,255,0.5);font-size:.875rem;">Mo–Fr: 09–18 Uhr</li>
+            <li style="color:rgba(255,255,255,0.5);font-size:.875rem;">Sa: 10–18 Uhr &nbsp;|&nbsp; So: Geschlossen</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bar">
+        <p>© 2025 Mademoiselle Gourmet Café Hildesheim. Alle Rechte vorbehalten.</p>
+        <div class="footer-bar-links">
+          <a href="#">Impressum</a>
+          <a href="#">Datenschutz</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp floating button -->
+  <a href="https://wa.me/4951211771883" class="whatsapp-btn" target="_blank" rel="noopener" aria-label="WhatsApp – Chat mit uns">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- Scroll to top -->
+  <button id="scroll-top" aria-label="Nach oben scrollen">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
